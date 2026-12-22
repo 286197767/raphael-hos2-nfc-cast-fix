@@ -1,0 +1,4 @@
+*.xml -text
+*.conf -text
+*.patch -text
+*.sh text eol=lf

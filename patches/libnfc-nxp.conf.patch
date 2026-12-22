@@ -1,0 +1,11 @@
+--- a/vendor/etc/libnfc-nxp.conf
++++ b/vendor/etc/libnfc-nxp.conf
+@@ -27,7 +27,7 @@
+ 
+ ###############################################################################
+ # Extension for Mifare reader enable
+-MIFARE_READER_ENABLE=0x01
++MIFARE_READER_ENABLE=0x00
+ 
+ ###############################################################################
+ # File name for Firmware
